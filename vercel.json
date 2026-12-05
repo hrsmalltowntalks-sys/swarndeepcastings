@@ -2,6 +2,21 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/assets/docs/rites-class-a-foundry-certificate-is-12117.pdf",
+      "destination": "/assets/docs/rites-class-a-foundry-certificate-is-12117-2026.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/img/rites-class-a-foundry-certificate.webp",
+      "destination": "/assets/img/rites-class-a-foundry-certificate-2026.webp",
+      "permanent": true
+    },
+    {
+      "source": "/assets/og/rites-class-a-foundry-certificate.jpg",
+      "destination": "/assets/og/rites-class-a-foundry-certificate-2026.jpg",
+      "permanent": true
+    },
+    {
       "source": "/assests/BROCHURE.pdf",
       "destination": "/assets/docs/swarndeep-castings-brochure.pdf",
       "permanent": true
